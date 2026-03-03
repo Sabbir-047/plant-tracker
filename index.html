@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Tracker</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <header class="w-11/12 mx-auto p-4 space-y-5">
+        <h1 class="text-6xl font-bold text-lime-500 text-center">Plant Tracker</h1>
+        <div class="grid grid-cols-3 py-6 gap-4">
+            <div class="bg-orange-100 p-4 rounded-2xl text-center space-y-4 text-4xl">
+                <p>Total</p>
+                <p id="total">0</p>
+            </div>
+            <div class="bg-lime-400 p-4 rounded-2xl text-center space-y-4 text-4xl">
+                <p>Thriving</p>
+                <p id="thrivingCount">0</p>
+            </div>
+            <div class="bg-red-400 p-4 rounded-2xl text-center space-y-4 text-4xl">
+                <p>Struggling</p>
+                <p id="strugglingCount">0</p>
+            </div>
+        </div>
+    </header>
+
+    <hr>
+
+
+    <!-- main function -->
+    <main class="w-11/12 mx-auto p-4 py-10 space-y-8">
+        <!-- Toggle Buttons -->
+        <div class="flex gap-4">
+            <button id="all-filter-btn" class="btn btn-neutral">All</button>
+            <button id="thriving-filter-btn" class="btn btn-outline btn-success">Thriving</button>
+            <button id="struggling-filter-btn" class="btn btn-outline btn-error">Struggling</button>
+        </div>
+
+
+        <!-- Plant content -->
+        <section id="allCard" class="space-y-5">
+            <!-- card-1 -->
+            <div class="plantCard flex justify-between border p-6 rounded-3xl">
+                <!-- left side -->
+                <div class="space-y-4">
+                    <!-- part one -->
+                    <div>
+                        <h2 class="plantName text-4xl">Plant Name 1</h2>
+                        <p class="latinName text-gray-400 text-xl">Latin Name</p>
+                    </div>
+                    <!-- part two -->
+                    <span class="light badge badge-outline badge-info">Bright Indicate</span>
+                    <span class="water badge badge-outline badge-info">Weekly</span>
+                    <!-- part three -->
+                     <br>
+                    <button class="btn">Not Applicable</button>
+                    <p>New Leaf growing every day with us</p>
+                    <div>
+                        <button class="btn btn-outline btn-success">Thrive</button>
+                        <button class="btn btn-outline btn-error">Struggle</button>
+                    </div>
+                </div>
+
+                <!-- right side -->
+                <div>
+                    <button class="btn btn-error">Delete</button>
+                </div>
+            </div>
+            <!-- card-2 -->
+            <div class="plantCard flex justify-between border p-6 rounded-3xl">
+                <!-- left side -->
+                <div class="space-y-4">
+                    <!-- part one -->
+                    <div>
+                        <h2 class="plantName text-4xl">Plant Name 2</h2>
+                        <p class="latinName text-gray-400 text-xl">Latin Name</p>
+                    </div>
+                    <!-- part two -->
+                    <span class="light badge badge-outline badge-info">Bright Indicate</span>
+                    <span class="water badge badge-outline badge-info">Weekly</span>
+                    <!-- part three -->
+                     <br>
+                    <button class="btn">Not Applicable</button>
+                    <p>New Leaf growing every day with us</p>
+                    <div>
+                        <button class="btn btn-outline btn-success">Thrive</button>
+                        <button class="btn btn-outline btn-error">Struggle</button>
+                    </div>
+                </div>
+
+                <!-- right side -->
+                <div>
+                    <button class="btn btn-error">Delete</button>
+                </div>
+            </div>
+            <!-- card-3 -->
+            <div class="plantCard flex justify-between border p-6 rounded-3xl">
+                <!-- left side -->
+                <div class="space-y-4">
+                    <!-- part one -->
+                    <div>
+                        <h2 class="plantName text-4xl">Plant Name 3</h2>
+                        <p class="latinName text-gray-400 text-xl">Latin Name</p>
+                    </div>
+                    <!-- part two -->
+                    <span class="light badge badge-outline badge-info">Bright Indicate</span>
+                    <span class="water badge badge-outline badge-info">Weekly</span>
+                    <!-- part three -->
+                     <br>
+                    <button class="btn">Not Applicable</button>
+                    <p>New Leaf growing every day with us</p>
+                    <div>
+                        <button class="btn btn-outline btn-success">Thrive</button>
+                        <button class="btn btn-outline btn-error">Struggle</button>
+                    </div>
+                </div>
+
+                <!-- right side -->
+                <div>
+                    <button class="btn btn-error">Delete</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- scripts -->
+     <script src="script.js"></script>
+</body>
+
+</html>
