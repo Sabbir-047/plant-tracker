@@ -35,10 +35,18 @@
     <main class="w-11/12 mx-auto p-4 py-10 space-y-8">
         <!-- Toggle Buttons -->
         <div class="flex gap-4">
-            <button id="all-filter-btn" class="btn btn-neutral">All</button>
-            <button id="thriving-filter-btn" class="btn btn-outline btn-success">Thriving</button>
-            <button id="struggling-filter-btn" class="btn btn-outline btn-error">Struggling</button>
+            <button id="all-filter-btn" class="btn btn-neutral" onclick="toggleStyle('all-filter-btn')">All</button>
+            <button id="thriving-filter-btn" class="btn btn-outline btn-success" onclick="toggleStyle('thriving-filter-btn')">Thriving</button>
+            <button id="struggling-filter-btn" class="btn btn-outline btn-error" onclick="toggleStyle('struggling-filter-btn')" >Struggling</button>
         </div>
+
+
+
+        <!-- Filtered Card -->
+        <section id="filtered-Section" class="hidden space-y-6">
+
+        </section>
+
 
 
         <!-- Plant content -->
@@ -57,11 +65,11 @@
                     <span class="water badge badge-outline badge-info">Weekly</span>
                     <!-- part three -->
                      <br>
-                    <button class="btn">Not Applicable</button>
-                    <p>New Leaf growing every day with us</p>
+                    <p class="leafStatus">Not Applicable</p>
+                    <p class="notes">New Leaf growing every day with us</p>
                     <div>
-                        <button class="btn btn-outline btn-success">Thrive</button>
-                        <button class="btn btn-outline btn-error">Struggle</button>
+                        <button class="thriving-btn btn btn-outline btn-success">Thrive</button>
+                        <button class="struggling-btn btn btn-outline btn-error">Struggle</button>
                     </div>
                 </div>
 
@@ -84,11 +92,11 @@
                     <span class="water badge badge-outline badge-info">Weekly</span>
                     <!-- part three -->
                      <br>
-                    <button class="btn">Not Applicable</button>
-                    <p>New Leaf growing every day with us</p>
+                    <p class="leafStatus">Not Applicable</p>
+                    <p class="notes">New Leaf growing every day with us</p>
                     <div>
-                        <button class="btn btn-outline btn-success">Thrive</button>
-                        <button class="btn btn-outline btn-error">Struggle</button>
+                        <button class="thriving-btn btn btn-outline btn-success">Thrive</button>
+                        <button class="struggling-btn btn btn-outline btn-error">Struggle</button>
                     </div>
                 </div>
 
@@ -111,11 +119,11 @@
                     <span class="water badge badge-outline badge-info">Weekly</span>
                     <!-- part three -->
                      <br>
-                    <button class="btn">Not Applicable</button>
-                    <p>New Leaf growing every day with us</p>
+                    <p class="leafStatus">Not Applicable</p>
+                    <p class="notes">New Leaf growing every day with us</p>
                     <div>
-                        <button class="btn btn-outline btn-success">Thrive</button>
-                        <button class="btn btn-outline btn-error">Struggle</button>
+                        <button class="thriving-btn btn btn-outline btn-success">Thrive</button>
+                        <button class="struggling-btn btn btn-outline btn-error">Struggle</button>
                     </div>
                 </div>
 
